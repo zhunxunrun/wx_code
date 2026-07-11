@@ -1,0 +1,36 @@
+.page-container {
+  min-height: 100vh;
+  background: #F5F5F7;
+  padding: 40rpx 32rpx;
+}
+
+.contact-section {
+  background: white;
+  border-radius: 24rpx;
+  padding: 48rpx 32rpx;
+  margin-bottom: 24rpx;
+  text-align: center;
+}
+
+.contact-icon {
+  font-size: 72rpx;
+  margin-bottom: 20rpx;
+}
+
+.contact-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12rpx;
+}
+
+.contact-desc {
+  font-size: 26rpx;
+  color: #666;
+  margin-bottom: 16rpx;
+}
+
+.contact-tip {
+  font-size: 24rpx;
+  color: #999;
+}

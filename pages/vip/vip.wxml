@@ -1,0 +1,56 @@
+<view class="page-container">
+  <view class="vip-header">
+    <view class="vip-icon">💎</view>
+    <view class="vip-title">VIP会员</view>
+    <view class="vip-desc">解锁全部内容，畅享快乐时光</view>
+  </view>
+
+  <view class="privilege-section">
+    <view class="section-title">会员特权</view>
+    <view class="privilege-list">
+      <view class="privilege-item">
+        <view class="privilege-icon">🎮</view>
+        <view class="privilege-text">全部飞行棋玩法</view>
+      </view>
+      <view class="privilege-item">
+        <view class="privilege-icon">🎯</view>
+        <view class="privilege-text">全部真心话大冒险</view>
+      </view>
+      <view class="privilege-item">
+        <view class="privilege-icon">💣</view>
+        <view class="privilege-text">全部扫雷玩法</view>
+      </view>
+      <view class="privilege-item">
+        <view class="privilege-icon">✨</view>
+        <view class="privilege-text">更多内容持续更新</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="price-section">
+    <view class="section-title">开通方式</view>
+    <view class="price-item" bindtap="goRedeem">
+      <view class="price-left">
+        <view class="price-name">卡密兑换</view>
+        <view class="price-desc">使用兑换码激活VIP</view>
+      </view>
+      <view class="price-go">兑换 ›</view>
+    </view>
+    <view class="price-item" bindtap="goShare">
+      <view class="price-left">
+        <view class="price-name">分享获取</view>
+        <view class="price-desc">邀请好友获取VIP时长</view>
+      </view>
+      <view class="price-go">去分享 ›</view>
+    </view>
+  </view>
+
+  <view class="tips-section">
+    <view class="tips-title">温馨提示</view>
+    <view class="tips-text">
+      <view>• 个人小程序暂不支持微信支付</view>
+      <view>• 可通过分享或卡密兑换获取VIP</view>
+      <view>• 如有疑问请联系客服</view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,27 @@
+# 小程序编译产物
+miniprogram_npm/
+node_modules/
+.DS_Store
+*.log
+
+# 小程序特定配置
+project.private.config.json
+project.config.json  # 如果想保留可以删去这行，但建议保留
+
+# 用户头像等临时文件
+images/*
+!images/README.md
+
+# 云开发
+cloudfunctions/*/node_modules/
+.cloudbaserc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+*.temp

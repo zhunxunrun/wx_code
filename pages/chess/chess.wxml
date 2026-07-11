@@ -1,0 +1,71 @@
+<view class="page-container">
+  <!-- 顶部玩家信息 -->
+  <view class="player-bar">
+    <view class="player-item">
+      <view class="player-avatar boy">
+        <image wx:if="{{boyAvatar}}" src="{{boyAvatar}}" mode="aspectFill" class="player-avatar-img"></image>
+        <view wx:else class="player-emoji">👦</view>
+      </view>
+      <view class="player-name">男生</view>
+      <view class="player-pos">位置: {{boyPos}}</view>
+    </view>
+    <view class="vs-text">VS</view>
+    <view class="player-item">
+      <view class="player-avatar girl">
+        <image wx:if="{{girlAvatar}}" src="{{girlAvatar}}" mode="aspectFill" class="player-avatar-img"></image>
+        <view wx:else class="player-emoji">👧</view>
+      </view>
+      <view class="player-name">女生</view>
+      <view class="player-pos">位置: {{girlPos}}</view>
+    </view>
+  </view>
+
+  <!-- 棋盘区域 -->
+  <view class="board-container">
+    <view class="board">
+      <!-- 47个格子，回字形 -->
+      <view class="cell {{item.type}}" wx:for="{{board}}" wx:key="index" style="{{item.style}}">
+        <view class="cell-content">{{item.content}}</view>
+        <!-- 玩家棋子 -->
+        <view class="piece boy" wx:if="{{boyPos === index}}">
+          <image wx:if="{{boyAvatar}}" src="{{boyAvatar}}" mode="aspectFill" class="piece-avatar"></image>
+          <view wx:else class="piece-emoji">👦</view>
+        </view>
+        <view class="piece girl" wx:if="{{girlPos === index}}">
+          <image wx:if="{{girlAvatar}}" src="{{girlAvatar}}" mode="aspectFill" class="piece-avatar"></image>
+          <view wx:else class="piece-emoji">👧</view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部骰子区域 -->
+  <view class="dice-area">
+    <view class="current-turn">
+      当前: {{currentTurn === 'boy' ? '男生' : '女生'}}
+    </view>
+    <view class="dice-btn {{rolling ? 'rolling' : ''}}" bindtap="rollDice">
+      <view class="dice-value">{{diceValue}}</view>
+    </view>
+    <view class="dice-tip">点击掷骰子</view>
+  </view>
+</view>
+
+<!-- 任务弹窗 -->
+<task-popup show="{{showTask}}" title="任务" task="{{currentTask}}" bind:confirm="onTaskConfirm"></task-popup>
+
+<!-- 胜利弹窗 -->
+<view class="popup-mask" wx:if="{{showWin}}">
+  <view class="popup-content">
+    <view class="popup-ribbon">🎉 恭喜 🎉</view>
+    <view class="win-text">{{winner === 'boy' ? '男生' : '女生'}}获胜！</view>
+    <view class="win-icon">🏆</view>
+    <view class="popup-footer">
+      <button class="btn-primary" bindtap="restart">再来一局</button>
+      <button class="btn-secondary" bindtap="goBack">返回首页</button>
+    </view>
+  </view>
+</view>
+
+<!-- 音乐浮窗 -->
+<music-float></music-float>

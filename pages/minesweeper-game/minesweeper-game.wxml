@@ -1,0 +1,83 @@
+<view class="page-container">
+  <!-- 顶部玩家信息 -->
+  <view class="top-bar">
+    <view class="player-info">
+      <view class="player-item">
+        <view class="player-avatar">
+          <image wx:if="{{boyAvatar}}" src="{{boyAvatar}}" mode="aspectFill" class="player-avatar-img"></image>
+          <view wx:else class="player-emoji">👦</view>
+        </view>
+        <view class="player-name">男生</view>
+      </view>
+      <view class="vs-text">VS</view>
+      <view class="player-item">
+        <view class="player-avatar">
+          <image wx:if="{{girlAvatar}}" src="{{girlAvatar}}" mode="aspectFill" class="player-avatar-img"></image>
+          <view wx:else class="player-emoji">👧</view>
+        </view>
+        <view class="player-name">女生</view>
+      </view>
+    </view>
+    <view class="bomb-count">
+      💣 炸弹: {{bombCount}}
+    </view>
+    <view class="help-btn" bindtap="showHelp">❓</view>
+  </view>
+
+  <!-- 回合提示 -->
+  <view class="turn-hint">
+    当前: {{currentTurn === 'boy' ? '男生' : '女生'}}
+  </view>
+
+  <!-- 棋盘 -->
+  <view class="board-container">
+    <view class="board">
+      <view
+        class="cell {{item.revealed ? 'revealed' : ''}} {{item.isMine ? 'mine' : ''}} {{item.hasBomb ? 'has-bomb' : ''}}"
+        wx:for="{{board}}"
+        wx:key="index"
+        bindtap="tapCell"
+        data-index="{{index}}"
+      >
+        <view class="cell-content" wx:if="{{!item.revealed}}">
+          <text class="heart">💜</text>
+        </view>
+        <view class="cell-content revealed" wx:if="{{item.revealed}}">
+          <text wx:if="{{item.isMine}}">💥</text>
+          <text wx:if="{{item.hasBomb}}">💣</text>
+          <text wx:if="{{!item.isMine && !item.hasBomb}}">✨</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部埋雷按钮 -->
+  <view class="footer">
+    <view class="bomb-btn" wx:if="{{!plantingBomb && bombCount > 0}}" bindtap="startPlantBomb">
+      放置炸弹 ({{bombCount}})
+    </view>
+    <view class="bomb-btn planting" wx:if="{{plantingBomb}}" bindtap="cancelPlantBomb">
+      点击格子放置炸弹 - 取消
+    </view>
+    <view class="end-btn" bindtap="endGame">结束游戏</view>
+  </view>
+</view>
+
+<!-- 任务弹窗 -->
+<task-popup show="{{showTask}}" title="惩罚" task="{{currentTask}}" bind:confirm="onTaskConfirm"></task-popup>
+
+<!-- 帮助弹窗 -->
+<view class="popup-mask" wx:if="{{showHelpPopup}}" bindtap="closeHelp">
+  <view class="popup-content" catchtap="empty">
+    <view class="popup-ribbon">游戏说明</view>
+    <view class="help-text">
+      <view>1. 轮流点击爱心格子翻开</view>
+      <view>2. 翻到💥地雷需完成惩罚</view>
+      <view>3. 💣炸弹道具可提前埋雷</view>
+      <view>4. 无胜负，尽情互动吧～</view>
+    </view>
+    <view class="btn-primary" bindtap="closeHelp">知道了！</view>
+  </view>
+</view>
+
+<music-float></music-float>

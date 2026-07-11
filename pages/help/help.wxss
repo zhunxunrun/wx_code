@@ -1,0 +1,33 @@
+.page-container {
+  min-height: 100vh;
+  background: #F5F5F7;
+  padding: 20rpx 32rpx;
+}
+
+.scroll-container {
+  height: calc(100vh - 40rpx);
+}
+
+.help-section {
+  background: white;
+  border-radius: 24rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+}
+
+.help-title {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.help-text {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 2;
+}
+
+.help-text view {
+  padding: 4rpx 0;
+}

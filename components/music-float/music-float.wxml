@@ -1,0 +1,5 @@
+<view class="music-float {{hidden ? 'hidden' : ''}}" bindtap="toggleFloat">
+  <view class="music-btn {{playing ? 'playing' : ''}}" bindtap="toggleMusic" catchtap="toggleMusic">
+    {{playing ? '🎵' : '🎶'}}
+  </view>
+</view>

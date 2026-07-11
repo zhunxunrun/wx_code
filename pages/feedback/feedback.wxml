@@ -1,0 +1,18 @@
+<view class="page-container">
+  <view class="form-section">
+    <view class="form-item">
+      <view class="form-label">反馈类型</view>
+      <view class="form-select">{{typeText}}</view>
+    </view>
+    <view class="form-item textarea">
+      <view class="form-label">反馈内容</view>
+      <textarea class="form-textarea" placeholder="请详细描述您的问题或建议" value="{{content}}" bindinput="onContentInput" />
+    </view>
+    <view class="form-item">
+      <view class="form-label">联系方式</view>
+      <input class="form-input" placeholder="选填，方便我们联系您" value="{{contact}}" bindinput="onContactInput" />
+    </view>
+  </view>
+
+  <view class="submit-btn" bindtap="submit">提交反馈</view>
+</view>

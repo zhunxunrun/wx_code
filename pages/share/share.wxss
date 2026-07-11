@@ -1,0 +1,99 @@
+.page-container {
+  min-height: 100vh;
+  background: #F5F5F7;
+  padding: 40rpx 32rpx;
+}
+
+.header-section {
+  background: linear-gradient(135deg, #FFE4EC 0%, #F0E6FF 100%);
+  border-radius: 24rpx;
+  padding: 60rpx 32rpx;
+  text-align: center;
+}
+
+.header-icon {
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+}
+
+.header-title {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 12rpx;
+}
+
+.header-desc {
+  font-size: 26rpx;
+  color: #666;
+}
+
+.rule-section,
+.record-section {
+  margin-top: 32rpx;
+  background: white;
+  border-radius: 24rpx;
+  padding: 32rpx;
+}
+
+.rule-title,
+.record-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 24rpx;
+}
+
+.rule-item {
+  display: flex;
+  align-items: center;
+  padding: 16rpx 0;
+}
+
+.rule-num {
+  width: 48rpx;
+  height: 48rpx;
+  background: linear-gradient(135deg, #FF6B9D 0%, #A855F7 100%);
+  border-radius: 50%;
+  color: white;
+  font-size: 24rpx;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+}
+
+.rule-text {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.record-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40rpx 0;
+}
+
+.record-icon {
+  font-size: 64rpx;
+  margin-bottom: 16rpx;
+  opacity: 0.4;
+}
+
+.record-text {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.share-btn {
+  margin-top: 60rpx;
+  background: linear-gradient(135deg, #FF6B9D 0%, #A855F7 100%);
+  color: white;
+  padding: 28rpx;
+  border-radius: 50rpx;
+  text-align: center;
+  font-size: 32rpx;
+  font-weight: 600;
+}

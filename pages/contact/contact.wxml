@@ -1,0 +1,15 @@
+<view class="page-container">
+  <view class="contact-section">
+    <view class="contact-icon">💬</view>
+    <view class="contact-title">微信客服</view>
+    <view class="contact-desc">如有问题请联系客服咨询</view>
+    <view class="contact-tip">（暂未开放，敬请期待）</view>
+  </view>
+
+  <view class="contact-section">
+    <view class="contact-icon">📧</view>
+    <view class="contact-title">邮箱反馈</view>
+    <view class="contact-desc">发送邮件反馈您的问题</view>
+    <view class="contact-tip">（暂未开放，敬请期待）</view>
+  </view>
+</view>

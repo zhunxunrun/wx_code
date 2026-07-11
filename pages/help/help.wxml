@@ -1,0 +1,42 @@
+<view class="page-container">
+  <scroll-view scroll-y class="scroll-container">
+    <view class="help-section">
+      <view class="help-title">🎮 飞行棋</view>
+      <view class="help-text">
+        <view>1. 两人轮流掷骰子前进</view>
+        <view>2. 停在普通格子需完成任务</view>
+        <view>3. ✈️飞机格可以向前跳5格</view>
+        <view>4. 🔙后退格需要退2格</view>
+        <view>5. 正好到达终点即为获胜</view>
+      </view>
+    </view>
+
+    <view class="help-section">
+      <view class="help-title">🎯 真心话大冒险</view>
+      <view class="help-text">
+        <view>1. 点击GO开始选择玩家</view>
+        <view>2. 被选中的玩家选择真心话或大冒险</view>
+        <view>3. 完成后可以开始下一轮</view>
+      </view>
+    </view>
+
+    <view class="help-section">
+      <view class="help-title">💣 扫雷</view>
+      <view class="help-text">
+        <view>1. 两人轮流点击格子翻开</view>
+        <view>2. 翻到地雷需完成惩罚</view>
+        <view>3. 炸弹道具可以提前埋雷</view>
+        <view>4. 无胜负，尽情互动吧</view>
+      </view>
+    </view>
+
+    <view class="help-section">
+      <view class="help-title">💎 VIP说明</view>
+      <view class="help-text">
+        <view>1. 每个游戏基础版免费玩</view>
+        <view>2. 更多玩法需要VIP解锁</view>
+        <view>3. VIP可通过分享或卡密获得</view>
+      </view>
+    </view>
+  </scroll-view>
+</view>

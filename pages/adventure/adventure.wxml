@@ -1,0 +1,46 @@
+<view class="page-container has-tab-bar">
+  <!-- 顶部Banner -->
+  <view class="banner">
+    <view class="banner-title">真心话大冒险</view>
+    <view class="banner-subtitle">心跳加速 趣味互动</view>
+  </view>
+
+  <!-- VIP横幅 -->
+  <view class="vip-banner" bindtap="goToVip">
+    <view class="vip-left">
+      <view class="vip-icon">💎</view>
+      <view class="vip-text">
+        <view class="vip-title">VIP会员</view>
+        <view class="vip-desc">解锁全部付费玩法</view>
+      </view>
+    </view>
+    <view class="vip-right">
+      <view class="vip-btn">立即开通</view>
+    </view>
+  </view>
+
+  <!-- 玩法列表 -->
+  <scroll-view class="game-list" scroll-y>
+    <view class="game-card {{item.free ? '' : 'locked'}}" wx:for="{{versions}}" wx:key="id" bindtap="selectVersion" data-id="{{item.id}}" data-free="{{item.free}}">
+      <view class="card-left">
+        <view class="card-title">
+          <text class="heart">❤️</text>
+          {{item.name}}
+        </view>
+        <view class="card-btn">{{item.free ? '立即开始' : '立即升温'}}</view>
+      </view>
+      <view class="card-right">
+        <view class="card-icon">{{getCardIcon(item.id)}}</view>
+      </view>
+      <view class="lock-overlay" wx:if="{{!item.free && !isVip}}">
+        <view class="lock-icon">🔒</view>
+        <view class="lock-text">VIP解锁</view>
+      </view>
+    </view>
+  </scroll-view>
+</view>
+
+<music-float></music-float>
+
+<!-- 底部导航 -->
+<tab-bar current="1"></tab-bar>

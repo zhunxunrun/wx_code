@@ -1,0 +1,20 @@
+<view class="page-container">
+  <view class="tip-section">
+    <view class="tip-icon">🎫</view>
+    <view class="tip-text">请输入您的兑换码</view>
+  </view>
+
+  <view class="input-section">
+    <input class="code-input" placeholder="请输入兑换码" value="{{code}}" bindinput="onCodeInput" />
+    <view class="btn-primary" bindtap="redeem">立即兑换</view>
+  </view>
+
+  <view class="help-section">
+    <view class="help-title">如何获取兑换码？</view>
+    <view class="help-text">
+      <view>1. 通过分享活动获取</view>
+      <view>2. 联系客服购买获取</view>
+      <view>3. 参与不定期活动获取</view>
+    </view>
+  </view>
+</view>

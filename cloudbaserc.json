@@ -1,0 +1,6 @@
+{
+  "envid": "your-env-id",
+  "region": "ap-guangzhou",
+  "functionRoot": "cloudfunctions/",
+  "jsonStyle": "v2"
+}

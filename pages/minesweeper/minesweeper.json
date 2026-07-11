@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "music-float": "/components/music-float/music-float",
+    "tab-bar": "/components/tab-bar/tab-bar"
+  },
+  "navigationBarTitleText": "扫雷"
+}

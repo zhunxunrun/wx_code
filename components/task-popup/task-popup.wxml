@@ -1,0 +1,14 @@
+<view class="popup-mask" wx:if="{{show}}" bindtap="onMaskTap">
+  <view class="popup-content" catchtap="empty">
+    <view class="popup-ribbon">{{title}}</view>
+    <view class="popup-body">
+      <view class="heart-bg">
+        <view class="heart-icon">❤️</view>
+      </view>
+      <view class="task-text">{{task}}</view>
+    </view>
+    <view class="popup-footer">
+      <button class="btn-primary" bindtap="onConfirm">完成啦！</button>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,33 @@
+<view class="page-container">
+  <view class="header-section">
+    <view class="header-icon">🎁</view>
+    <view class="header-title">分享给好友</view>
+    <view class="header-desc">邀请好友一起玩，双方都可获得VIP时长</view>
+  </view>
+
+  <view class="rule-section">
+    <view class="rule-title">活动规则</view>
+    <view class="rule-item">
+      <view class="rule-num">1</view>
+      <view class="rule-text">分享小程序给好友</view>
+    </view>
+    <view class="rule-item">
+      <view class="rule-num">2</view>
+      <view class="rule-text">好友通过分享链接进入</view>
+    </view>
+    <view class="rule-item">
+      <view class="rule-num">3</view>
+      <view class="rule-text">双方都可获得1天VIP时长</view>
+    </view>
+  </view>
+
+  <view class="record-section">
+    <view class="record-title">我的记录</view>
+    <view class="record-empty">
+      <view class="record-icon">📋</view>
+      <view class="record-text">暂无记录，快去分享吧～</view>
+    </view>
+  </view>
+
+  <view class="share-btn" open-type="share">立即分享给好友</view>
+</view>

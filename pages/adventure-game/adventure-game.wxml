@@ -1,0 +1,75 @@
+<view class="page-container">
+  <!-- 装饰幕布 -->
+  <view class="curtain top-left {{showChoices ? 'open' : ''}}"></view>
+  <view class="curtain bottom-right {{showChoices ? 'open' : ''}}"></view>
+
+  <!-- 装饰元素 -->
+  <view class="decoration heart-1">💕</view>
+  <view class="decoration heart-2">💗</view>
+  <view class="decoration star-1">✨</view>
+  <view class="decoration star-2">💫</view>
+
+  <!-- 游戏主区域 -->
+  <view class="game-area">
+    <!-- 三个圈 - 开始阶段 -->
+    <view class="circles-container" wx:if="{{phase === 'start'}}">
+      <view class="circle-wrapper boy-wrapper {{spinning ? 'spin-clockwise' : ''}}">
+        <view class="circle boy">
+          <image wx:if="{{boyAvatar}}" src="{{boyAvatar}}" mode="aspectFill" class="circle-avatar"></image>
+          <view wx:else class="circle-emoji">👦</view>
+        </view>
+      </view>
+
+      <view class="circle go heart-beat" bindtap="startGame">
+        <view class="go-text">GO</view>
+      </view>
+
+      <view class="circle-wrapper girl-wrapper {{spinning ? 'spin-counter' : ''}}">
+        <view class="circle girl">
+          <image wx:if="{{girlAvatar}}" src="{{girlAvatar}}" mode="aspectFill" class="circle-avatar"></image>
+          <view wx:else class="circle-emoji">👧</view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 只显示选中的玩家 -->
+    <view class="selected-container" wx:if="{{phase === 'selected'}}">
+      <view class="selected-player show-up">
+        <view class="selected-avatar">
+          <image wx:if="{{selectedAvatar}}" src="{{selectedAvatar}}" mode="aspectFill" class="selected-avatar-img"></image>
+          <view wx:else class="selected-emoji">{{selectedPlayer === 'boy' ? '👦' : '👧'}}</view>
+        </view>
+        <view class="selected-text">{{selectedPlayer === 'boy' ? '轮到你啦' : '轮到你啦'}}</view>
+      </view>
+    </view>
+
+    <!-- 选择真心话大冒险 -->
+    <view class="choices-container" wx:if="{{phase === 'choice'}}">
+      <view class="choice-backdrop"></view>
+      <view class="choice-buttons">
+        <view class="choice-btn truth bounce-in" bindtap="selectChoice" data-type="truth">
+          <view class="choice-icon">💬</view>
+          <view class="choice-text">真心话</view>
+        </view>
+        <view class="choice-btn dare bounce-in-delay" bindtap="selectChoice" data-type="dare">
+          <view class="choice-icon">🎯</view>
+          <view class="choice-text">大冒险</view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 显示结果 -->
+    <view class="result-container" wx:if="{{phase === 'result'}}">
+      <view class="result-type">{{resultType === 'truth' ? '真心话' : '大冒险'}}</view>
+      <view class="result-content fade-in">{{resultContent}}</view>
+      <view class="next-btn" bindtap="nextRound">下一轮</view>
+    </view>
+  </view>
+
+  <!-- 底部结束按钮 -->
+  <view class="footer" wx:if="{{phase !== 'result'}}">
+    <view class="end-btn" bindtap="endGame">结束游戏</view>
+  </view>
+</view>
+
+<music-float></music-float>

@@ -1,0 +1,30 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/chess/chess",
+    "pages/adventure/adventure",
+    "pages/adventure-game/adventure-game",
+    "pages/minesweeper/minesweeper",
+    "pages/minesweeper-game/minesweeper-game",
+    "pages/mine/mine",
+    "pages/profile/profile",
+    "pages/vip/vip",
+    "pages/redeem/redeem",
+    "pages/orders/orders",
+    "pages/notifications/notifications",
+    "pages/feedback/feedback",
+    "pages/contact/contact",
+    "pages/help/help",
+    "pages/share/share"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#FFB6C1",
+    "navigationBarTitleText": "情侣时空",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#FFF5F7"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

@@ -1,0 +1,18 @@
+<view class="tab-bar">
+  <view class="tab-item {{current === 0 ? 'active' : ''}}" bindtap="switchTab" data-index="0" data-path="/pages/index/index">
+    <view class="tab-icon">{{current === 0 ? '🎮' : '🎮'}}</view>
+    <view class="tab-text">飞行棋</view>
+  </view>
+  <view class="tab-item {{current === 1 ? 'active' : ''}}" bindtap="switchTab" data-index="1" data-path="/pages/adventure/adventure">
+    <view class="tab-icon">{{current === 1 ? '🎯' : '🎯'}}</view>
+    <view class="tab-text">大冒险</view>
+  </view>
+  <view class="tab-item {{current === 2 ? 'active' : ''}}" bindtap="switchTab" data-index="2" data-path="/pages/minesweeper/minesweeper">
+    <view class="tab-icon">{{current === 2 ? '💣' : '💣'}}</view>
+    <view class="tab-text">扫雷</view>
+  </view>
+  <view class="tab-item {{current === 3 ? 'active' : ''}}" bindtap="switchTab" data-index="3" data-path="/pages/mine/mine">
+    <view class="tab-icon">{{current === 3 ? '👤' : '👤'}}</view>
+    <view class="tab-text">我的</view>
+  </view>
+</view>
